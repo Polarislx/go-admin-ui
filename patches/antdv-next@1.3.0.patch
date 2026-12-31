@@ -1,0 +1,26 @@
+diff --git a/dist/form/FormItem/index.js b/dist/form/FormItem/index.js
+index 3b86d6c39612d34d14ec7d069fc144157b41710f..7ea362d48052e51f7519075ff64d0d27d3624582 100644
+--- a/dist/form/FormItem/index.js
++++ b/dist/form/FormItem/index.js
+@@ -28,7 +28,7 @@ function genEmptyMeta() {
+ 		validated: false
+ 	};
+ }
+-const InternalFormItem = /* @__PURE__ */ defineComponent((props, { slots, attrs }) => {
++const InternalFormItem = /* @__PURE__ */ defineComponent((props, { slots, attrs, expose }) => {
+ 	const formContext = useFormContext();
+ 	const mergedValidateTrigger = computed(() => {
+ 		const { trigger, validateTrigger } = props;
+@@ -212,6 +212,12 @@ const InternalFormItem = /* @__PURE__ */ defineComponent((props, { slots, attrs
+ 		updateMeta({ touched: true });
+ 		triggerValidate("focus");
+ 	};
++	expose({
++		clearValidate,
++		resetField,
++		onFieldBlur,
++		onFieldChange
++	});
+ 	watch(fieldValue, (val, prev) => {
+ 		if (!hasName.value) return;
+ 		if (validateDisabled.value) {

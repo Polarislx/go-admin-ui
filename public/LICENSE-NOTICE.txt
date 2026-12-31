@@ -1,0 +1,29 @@
+Go Admin UI
+
+The project sources and the bundled Vben sources covered by the MIT
+license retain the copyright notices in LICENSE.txt.
+
+The default frontend build incorporates the self-hosted TinyMCE 7.9.1
+editor. TinyMCE is copyright (c) 2024, Ephox Corporation DBA Tiny
+Technologies, Inc., licensed under the GNU General Public License,
+version 2 or any later version (GPL-2.0-or-later).
+
+The combined frontend with this editor is distributed under the GNU
+General Public License version 3. See GPL-3.0.txt. It is distributed
+without any warranty, including the implied warranties of merchantability
+or fitness for a particular purpose. The original licenses for individual
+components remain in effect. See THIRD-PARTY-LICENSES.txt for dependency
+notices collected during the build.
+
+Distributors must provide the complete corresponding source for the
+actual version they convey under the applicable GPL terms. Offer the
+source alongside the build, including modifications and build scripts.
+
+Project source
+https://gitee.com/polaris_dev/go-admin-ui
+
+TinyMCE licensing
+https://www.tiny.cloud/docs/tinymce/7/license-key/
+
+Upstream Vben source
+https://github.com/vbenjs/vue-vben-admin/tree/v5.7.0
