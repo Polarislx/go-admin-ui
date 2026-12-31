@@ -2,7 +2,7 @@
 
 **基于 Vue 3、TypeScript、Vite 和 antdv-next 的管理后台**
 
-[仓库地址](#仓库地址) · [快速开始](#快速开始) · [内置功能](#内置功能) · [技术栈](#技术栈) · [环境配置](#环境配置) · [接口与权限](#接口与权限) · [二次开发](#二次开发) · [生产部署](#生产部署)
+[仓库地址](#仓库地址) · [效果演示](#效果演示) · [快速开始](#快速开始) · [内置功能](#内置功能) · [技术栈](#技术栈) · [环境配置](#环境配置) · [接口与权限](#接口与权限) · [二次开发](#二次开发) · [生产部署](#生产部署)
 
 ## 仓库地址
 
@@ -44,6 +44,44 @@ Go Admin UI 是 [Go Admin](https://github.com/Polarislx/go-admin) 的配套管�
 | 表单设计 | 拖放控件、编辑属性、预览并保存表单配置 | [表单构建](./src/views/dev-tools/build) · [设计器](./src/views/dev-tools/build/designer) |
 | 接口调试 | 查看接口定义、发送请求并检查响应 | [系统接口](./src/views/dev-tools/swagger) |
 | 任务与监控 | 管理定时任务的启停，查看服务器运行状态 | [定时任务](./src/views/admin/sys-job) · [服务器监控](./src/views/admin/monitor) |
+
+## 效果演示
+
+以下截图来自连接 [Go Admin 后端](https://github.com/Polarislx/go-admin) 的管理端。工作台和分析页使用内置示例数据。点击图片可查看原图。
+
+### 数据概览与登录
+
+| 流量趋势 · 浅色 | 月访问量 · 深色 |
+| :---: | :---: |
+| [![分析页的流量趋势、访问数量和访问来源](./docs/screenshots/analytics-light.png)](./docs/screenshots/analytics-light.png) | [![深色主题下按月份展示访问量](./docs/screenshots/analytics-dark.png)](./docs/screenshots/analytics-dark.png) |
+
+| 验证码登录 | 工作台 |
+| :---: | :---: |
+| [![管理端登录页与图形验证码](./docs/screenshots/login.png)](./docs/screenshots/login.png) | [![工作台的项目、快捷导航、动态和待办事项](./docs/screenshots/workspace.png)](./docs/screenshots/workspace.png) |
+
+### 系统管理
+
+| 菜单管理 | 角色授权 |
+| :---: | :---: |
+| [![系统菜单、组件路径和按钮权限标识](./docs/screenshots/menus.png)](./docs/screenshots/menus.png) | [![系统管理员的菜单和按钮权限树](./docs/screenshots/role-permissions.png)](./docs/screenshots/role-permissions.png) |
+
+| 字典管理 | 接口管理 |
+| :---: | :---: |
+| [![操作类型字典与对应的字典数据](./docs/screenshots/dictionaries.png)](./docs/screenshots/dictionaries.png) | [![接口名称、请求方式和路由列表](./docs/screenshots/api-registry.png)](./docs/screenshots/api-registry.png) |
+
+### 开发工具
+
+代码生成器可从 MySQL 选择业务表。表单设计器以会议预约为例，展示从配置字段到预览填写效果的过程。
+
+| 代码生成 · 选择数据表 | 系统接口 · 查询用户 API |
+| :---: | :---: |
+| [![代码生成器中可导入的 MySQL 表与注释](./docs/screenshots/codegen.png)](./docs/screenshots/codegen.png) | [![按路径筛选的用户接口、请求方式与说明](./docs/screenshots/api-explorer.png)](./docs/screenshots/api-explorer.png) |
+
+| 表单设计 | 表单预览 |
+| :---: | :---: |
+| [![在表单设计器中配置会议预约字段](./docs/screenshots/form-designer.png)](./docs/screenshots/form-designer.png) | [![会议预约表单的填写效果](./docs/screenshots/form-preview.png)](./docs/screenshots/form-preview.png) |
+
+[前往快速开始](#快速开始)
 
 ## 技术栈
 
